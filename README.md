@@ -95,11 +95,21 @@
 
 ---
 
-## 👥 Tim Pengembang (Kelompok 9 — Teknik Fisika ITERA)
-* **Ashar Hafid Nurqolby** (123320011) — Ketua
-* **Bragita Devania Kudadiri** (123320018)
-* **Rianti Nathalia Nababan** (123320061)
-* **Hasyim Satya Darma** (123320001)
-* **Anan Adha** (120320013)
+## 🏛️ Afiliasi & Proyek
 
-*Proyek Akhir Mata Kuliah Capstone Design (TF25-40001) — Program Studi Teknik Fisika, Institut Teknologi Sumatera, 2026.*
+* **Laboratorium:** Cyber Physical System (CPS) Lab, Teknik Fisika ITERA
+* **Keterangan:** Proyek Akhir Mata Kuliah Capstone Design (TF25-40001) — Program Studi Teknik Fisika, Institut Teknologi Sumatera, 2026.
+
+---
+
+## 🏛️ Afiliasi & Proyek
+
+* **Laboratorium:** Cyber Physical System (CPS) Lab, Teknik Fisika ITERA
+* **Keterangan:** Proyek Akhir Mata Kuliah Capstone Design (TF25-40001) — Program Studi Teknik Fisika, Institut Teknologi Sumatera, 2026.
+
+---
+
+## 🏛️ Afiliasi & Proyek
+
+* **Laboratorium:** Cyber Physical System (CPS) Lab, Teknik Fisika ITERA
+* **Keterangan:** Proyek Akhir Mata Kuliah Capstone Design (TF25-40001) — Program Studi Teknik Fisika, Institut Teknologi Sumatera, 2026.

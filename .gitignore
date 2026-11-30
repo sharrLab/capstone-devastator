@@ -2,3 +2,34 @@ __pycache__/
 *.pyc
 *.bak
 *.zip
+# Skrip pengujian & pengambilan data lapangan
+uji_jarak.py
+ukur_peta.py
+catat_nav.py
+*uji*.py
+*ukur*.py
+*catat*.py
+*test*.py
+
+# Data mentah, log pengukuran, dan rosbag
+*.csv
+*.log
+*.bag
+*.db3
+*.mcap
+data/
+logs/
+hasil_uji/
+
+# Folder hasil build ROS 2 (colcon) & PlatformIO
+build/
+install/
+log/
+.pio/
+
+# Cache Python & editor
+__pycache__/
+*.pyc
+*.pyo
+.vscode/
+.DS_Store

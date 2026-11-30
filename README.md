@@ -99,17 +99,3 @@
 
 * **Laboratorium:** Cyber Physical System (CPS) Lab, Teknik Fisika ITERA
 * **Keterangan:** Proyek Akhir Mata Kuliah Capstone Design (TF25-40001) — Program Studi Teknik Fisika, Institut Teknologi Sumatera, 2026.
-
----
-
-## 🏛️ Afiliasi & Proyek
-
-* **Laboratorium:** Cyber Physical System (CPS) Lab, Teknik Fisika ITERA
-* **Keterangan:** Proyek Akhir Mata Kuliah Capstone Design (TF25-40001) — Program Studi Teknik Fisika, Institut Teknologi Sumatera, 2026.
-
----
-
-## 🏛️ Afiliasi & Proyek
-
-* **Laboratorium:** Cyber Physical System (CPS) Lab, Teknik Fisika ITERA
-* **Keterangan:** Proyek Akhir Mata Kuliah Capstone Design (TF25-40001) — Program Studi Teknik Fisika, Institut Teknologi Sumatera, 2026.
